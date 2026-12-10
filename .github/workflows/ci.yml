@@ -24,5 +24,4 @@ jobs:
         with:
           globs: |
             readme.md
-            docs/**/*.md
             *.md
