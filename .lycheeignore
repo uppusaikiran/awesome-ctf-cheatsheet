@@ -1,0 +1,7 @@
+# URLs that are expected to fail automated checking (bot protection, auth walls,
+# or deliberately ephemeral CTF/demo hosts). Link checker skips these.
+https://www.guballa.de/vigenere-solver
+http://rumkin.com/tools/cipher/otp.php
+https://hunter.io
+https://haveibeenpwned.com
+https://crackstation.net

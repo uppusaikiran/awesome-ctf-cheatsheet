@@ -1,0 +1,20 @@
+# markdownlint-cli2 configuration
+# Cheatsheet content favours scannability over strict prose rules, so the
+# noisier stylistic checks are relaxed while structural ones stay enabled.
+config:
+  default: true
+  MD013: false # line length — long commands and tables are intentional
+  MD024: false # duplicate headings — "Pro Tips for CTFs" repeats per section
+  MD026: false # trailing punctuation in headings (e.g. "Pro Tips:")
+  MD033: false # inline HTML — used for the logo <img>
+  MD036: false # emphasis used as pseudo-heading in a few places
+  MD040: false # fenced code language — sample outputs are plain text
+  MD041: false # first line in file need not be a top-level heading
+
+globs:
+  - "readme.md"
+  - "*.md"
+  - "docs/**/*.md"
+
+ignores:
+  - "node_modules"
