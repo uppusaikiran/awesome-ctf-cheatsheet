@@ -23,4 +23,6 @@ Read the tab-separated columns as frame number, Unix timestamp, transaction ID, 
 
 In Wireshark, use the `dns` display filter, then select the frame and expand the DNS layer. Keep the frame numbers in your notes so someone else can open the same evidence.
 
+Some Ubuntu releases restrict where TShark can read capture files. If TShark reports a permission error for a file you own, try a working copy in a private directory under `/tmp`.
+
 Try [A short DNS trace](../practice/README.md#a-short-dns-trace). See the [TShark manual](https://www.wireshark.org/docs/man-pages/tshark.html) and [DNS field reference](https://www.wireshark.org/docs/dfref/d/dns.html).

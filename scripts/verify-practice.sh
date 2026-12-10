@@ -36,7 +36,11 @@ if [[ "$timeline" != "$expected_timeline" ]]; then
 fi
 printf 'Out-of-order incident passed.\n'
 
-dns=$(tshark -n -r practice/fixtures/dns-trace.pcap \
+# Ubuntu's TShark profile permits captures under /tmp.
+capture_dir=$(mktemp -d /tmp/ctf-practice.XXXXXX)
+trap 'rm -f -- "$capture_dir/dns-trace.pcap"; rmdir -- "$capture_dir"' EXIT
+cp practice/fixtures/dns-trace.pcap "$capture_dir/dns-trace.pcap"
+dns=$(tshark -n -r "$capture_dir/dns-trace.pcap" \
   -Y 'dns.qry.name == "mirror.example.test"' -T fields \
   -e frame.number -e dns.id -e dns.flags.response -e dns.a)
 expected_dns=$'2\t0x0065\t0\t\n4\t0x0065\t1\t192.0.2.42'
