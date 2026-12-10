@@ -42,7 +42,8 @@ trap 'rm -f -- "$capture_dir/dns-trace.pcap"; rmdir -- "$capture_dir"' EXIT
 cp practice/fixtures/dns-trace.pcap "$capture_dir/dns-trace.pcap"
 dns=$(tshark -n -r "$capture_dir/dns-trace.pcap" \
   -Y 'dns.qry.name == "mirror.example.test"' -T fields \
-  -e frame.number -e dns.id -e dns.flags.response -e dns.a)
+  -e frame.number -e dns.id -e dns.flags.response -e dns.a |
+  sed -e $'s/\tFalse\t/\t0\t/' -e $'s/\tTrue\t/\t1\t/')
 expected_dns=$'2\t0x0065\t0\t\n4\t0x0065\t1\t192.0.2.42'
 if [[ "$dns" != "$expected_dns" ]]; then
   printf 'Unexpected DNS trace:\n%s\n' "$dns" >&2

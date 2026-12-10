@@ -82,6 +82,6 @@ tshark -n -r practice/fixtures/dns-trace.pcap \
   -e frame.number -e dns.id -e dns.flags.response -e dns.a
 ```
 
-Frame `2` is the question and frame `4` is the response. Both use transaction ID `0x0065`. The response contains `192.0.2.42`.
+Frame `2` is the question and frame `4` is the response. Both use transaction ID `0x0065`. The response contains `192.0.2.42`. Depending on the TShark version, the response flag displays as `0` or `False` for the question and `1` or `True` for the response.
 
 </details>
