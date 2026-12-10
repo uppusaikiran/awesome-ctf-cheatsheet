@@ -1,2 +1,3 @@
-* text=auto
-readme.md merge=union
+* text=auto eol=lf
+*.dat binary
+*.pcap binary

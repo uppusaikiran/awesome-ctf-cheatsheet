@@ -1,8 +1,19 @@
 {
-	"scripts": {
-		"test": "awesome-lint"
-	},
-	"devDependencies": {
-		"awesome-lint": "*"
-	}
+  "name": "awesome-ctf-cheatsheet",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "search": "node scripts/search.mjs",
+    "lint": "markdownlint-cli2",
+    "test": "npm run lint && node --test",
+    "verify:practice": "bash scripts/verify-practice.sh"
+  },
+  "devDependencies": {
+    "github-slugger": "2.0.0",
+    "markdown-it": "15.0.3",
+    "markdownlint-cli2": "0.24.2"
+  }
 }

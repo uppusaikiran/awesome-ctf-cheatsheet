@@ -1,0 +1,21 @@
+name: Guide or exercise issue
+description: Report outdated instructions, unclear steps, or an incorrect exercise result.
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Page and section
+      placeholder: "Packet captures, Build a DNS timeline"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual results
+      description: Include the command you used and redact private data from logs or output.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and tool versions

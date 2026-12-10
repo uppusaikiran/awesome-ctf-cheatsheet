@@ -1,0 +1,4 @@
+{"ts":"2026-01-01T12:00:03Z","request_id":"req-170","status":503,"path":"/reports"}
+{"ts":"2026-01-01T12:00:02Z","request_id":"req-171","status":502,"path":"/reports"}
+{"ts":"2026-01-01T12:00:01Z","request_id":"req-170","status":200,"path":"/reports"}
+{"ts":"2026-01-01T12:00:04Z","request_id":"req-172","status":200,"path":"/status"}
