@@ -16,7 +16,7 @@ jobs:
     name: Check links
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: Link Checker
         uses: lycheeverse/lychee-action@v2
         with:
