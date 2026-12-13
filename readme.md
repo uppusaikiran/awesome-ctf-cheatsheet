@@ -515,6 +515,7 @@ exiftool photo.jpg                        # GPS/EXIF → geolocation
 
 - **Reverse image**: Google Lens, Yandex, TinEye.
 - **People/usernames**: [WhatsMyName](https://whatsmyname.app/), Sherlock.
+- **Hosted username research**: [UserSearch](https://usersearch.com/) combines username, email and phone lookups with premium OSINT data; some username checks need no account, full access requires an account, and premium data is paid.
 - **Infra**: [Shodan](https://www.shodan.io/), [crt.sh](https://crt.sh/) (cert transparency → subdomains), DNS dumpster.
 - **Wayback**: `https://web.archive.org/` for removed pages and old secrets.
 
